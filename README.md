@@ -47,14 +47,14 @@ Tu información profesional suele estar dispersa: código en GitHub, proyectos e
 
 ## 👤 Datos
 
-- **Autor:** Daniel Martín Hurtado ([@eldanimh](https://github.com/eldanimh))
+- **Autor:** Daniel Martín Hurtado ([@danimhdev](https://github.com/danimhdev))
 - **Web**: [creator.danimh.dev](https://creator.danimh.dev)
 
 ## ⚙️ Instalación
 
 ```bash
 # 1. Clona el repositorio y entra en la carpeta
-git clone https://github.com/eldanimh/PortfolioCreator.git
+git clone https://github.com/danimhdev/PortfolioCreator.git
 cd PortfolioCreator
 
 # 2. Crea y activa un entorno virtual
